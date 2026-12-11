@@ -1,0 +1,1 @@
+# vatanima_hizmet_depo_herkese_acik_dikkat
